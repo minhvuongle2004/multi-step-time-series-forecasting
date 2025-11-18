@@ -1,0 +1,15 @@
+# Python virtual env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files
+*.db
+*.sqlite
+
+# Large binary libs
+*.dll
+*.pyd
